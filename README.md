@@ -25,8 +25,8 @@ Os dados são fictícios e definidos localmente no projeto. A aplicação é dem
 É necessário ter o Node.js instalado. Clone o repositório, instale as dependências e inicie o servidor de desenvolvimento:
 
 ```bash
-git clone https://github.com/strondinha/ByteStore-React.git
-cd ByteStore-React
+git clone https://github.com/strondinha/ByteStore-ReactJS.git
+cd ByteStore-ReactJS
 npm install
 npm run dev
 ```
@@ -43,12 +43,12 @@ Os arquivos de produção serão gerados na pasta `dist/`.
 
 ## Repositório
 
-[https://github.com/strondinha/ByteStore-React](https://github.com/strondinha/ByteStore-React)
+[https://github.com/strondinha/ByteStore-ReactJS](https://github.com/strondinha/ByteStore-ReactJS)
 
 ## Estrutura do projeto
 
 ```text
-ByteStore-React/
+ByteStore-ReactJS/
 ├── public/
 ├── src/
 │   ├── components/
